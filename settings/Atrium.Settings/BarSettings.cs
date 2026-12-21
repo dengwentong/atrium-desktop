@@ -155,7 +155,7 @@ internal sealed partial class BarSettings
     public bool NotifyShowIcon { get; set; } = true;   // show the sender's app icon on notification cards
     public bool NotifyFullscreen { get; set; }         // popups also over full-screen apps (never games)
     public bool ImeStatus { get; set; } = true;        // the status icon shows the foreground window's input language
-    public bool ImeBubble { get; set; } = true;        // with ImeStatus: a bubble from the bottom announces a change while the bar is hidden
+    public bool ImeBubble { get; set; } = true;        // with ImeStatus: a bubble from the bottom announces a change
     public bool NotifyListener { get; set; } = true;   // Windows notifications as Atrium cards
     public bool NotifyFeishu { get; set; } = true;     // Feishu messages as Atrium cards (its own popup, read only)
     public bool NotifyWeChat { get; set; } = true;     // WeChat messages as Atrium cards (its chat list, read only)

@@ -153,7 +153,7 @@ struct AppState {
     std::unique_ptr<WinKey> winKey;
     std::unique_ptr<ImeWatcher> imeWatcher; // the events that may change the input method (issue #56)
     ImeWatch imeWatch;                      // what announces (a foreground change only reseeds it)
-    std::unique_ptr<ImeBubble> ime;         // the bubble that announces while the bar is hidden
+    std::unique_ptr<ImeBubble> ime;         // the bubble that announces input method and CapsLock changes
     std::unique_ptr<Moonrise> moonrise;     // the thin sea and buoy while the bar is hidden
     bool imeOn = true;                      // the "show the input language" setting, as last applied
     bool imeBubble = true;                  // imeBubble, as last applied
