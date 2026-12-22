@@ -186,6 +186,7 @@ struct Settings {
     bool notifyFullscreen = false;   // popups also over full-screen apps (never games)
     bool imeStatus = true;           // the status icon shows the foreground window's input language (issue #56)
     bool imeBubble = true;           // with imeStatus: a change is announced by a bubble rising from the bottom
+    bool imeBubbleWithBar = false;   // with imeBubble: also show the bubble while the taskbar is visible
     bool notifyListener = true;      // Windows notifications as Atrium cards (UserNotificationListener)
     bool notifyFeishu = true;        // Feishu messages as Atrium cards (its own popup, read through UI Automation)
     bool notifyWeChat = true;        // WeChat messages as Atrium cards (its chat list, read through UI Automation)
